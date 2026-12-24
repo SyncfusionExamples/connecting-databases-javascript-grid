@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Grid DuckDB Integration</title>
+    <!-- Syncfusion Material 3 theme -->
+    <link
+        href="https://cdn.syncfusion.com/ej2/36.1.28/material3.css"
+        rel="stylesheet"
+    />
+    <!-- Syncfusion EJ2 Grid -->
+    <script src="https://cdn.syncfusion.com/ej2/36.1.28/dist/ej2.min.js"></script>
+    <!-- DuckDB-Wasm CDN -->
+    <script type="importmap">
+    {
+        "imports": {
+            "@duckdb/duckdb-wasm": "https://cdn.jsdelivr.net/npm/@duckdb/duckdb-wasm@1.33.1-dev57.0/+esm"
+        }
+    }
+    </script>
+</head>
+
+<body>
+    <div id="Grid"></div>
+    <script type="module" src="./index.js"></script>
+</body>
+</html>
